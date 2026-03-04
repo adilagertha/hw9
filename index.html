@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HomeWork 9</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        html,body{
+            height: 100%;
+        }
+        body{
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(180deg,#5B507A,#5B618A,#9EADC8);
+            color: white;
+        }
+        h1{
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .caesar{
+            height: 300px;
+            width: 300px;
+            margin: 25px;
+            background: url(ceasar.png)
+            center/cover;
+            border-radius: 25%;
+            cursor: pointer;
+            filter: blur(5px);
+            transition: 10s;
+        }
+        .caesar:hover{
+            filter: blur(0);
+        }
+        .answer1{
+            border: solid black;
+            width: 100px;
+            margin: 25px;
+            filter: blur(5px);
+            transition: 1s;
+            margin: 20px;
+        }
+        .answer1:hover{
+            filter: blur(0);
+        }
+        .griffin{
+            height: 300px;
+            width: 300px;
+            margin: 25px;
+            background: url(image.png)
+            center/cover;
+            border-radius: 25%;
+            cursor: pointer;
+            filter: blur(5px);
+            transition: 10s;
+        }
+        .griffin:hover{
+            filter: blur(0);
+        }
+
+
+    </style>
+</head>
+<body>
+    <h1>Məşhuru Təxmin Et.</h1>
+    <div class="caesar"></div>
+    <div class="answer">Cavab:</div>
+    <div class="answer1">Yuli Ceaser</div>
+    <br><br>
+    <div class="griffin"></div>
+    <div class="answer">Cavab:</div>
+    <div class="answer1">Stewie Griffin</div>
+</body>
+</html>
